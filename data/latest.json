@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T12:20:59+08:00",
-  "source_note": "ActiveSG from the Tue 8 Dec 12:20pm SGT noon leftover scan; OnePA from the Sat 5 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
+  "checked_at": "2026-12-10T22:10:29+08:00",
+  "source_note": "ActiveSG from the Tue 8 Dec 12:20pm SGT noon leftover scan; OnePA from the Thu 10 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
   "weekend": [
     "2026-12-12",
     "2026-12-13"
@@ -91,7 +91,7 @@
       "book_url": "https://activesg.gov.sg/facility-bookings/activities"
     }
   ],
-  "onepa_note": "OnePA: no qualifying weekend blocks at the 25 central/west-central CCs as of Sat 5 Dec 10:05pm.",
+  "onepa_note": "OnePA: no qualifying weekend blocks at the 25 central/west-central CCs as of Thu 10 Dec 10:05pm.",
   "tennis": [
     {
       "system": "ActiveSG",
