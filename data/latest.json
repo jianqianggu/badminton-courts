@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T12:23:37+08:00",
+  "checked_at": "2026-12-19T22:10:28+08:00",
   "source_note": "ActiveSG from the Tue 15 Dec 12:23pm SGT noon leftover scan; OnePA from the Fri 11 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
   "weekend": [
     "2026-12-19",
@@ -29,9 +29,21 @@
       "courts": "2 courts",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities"
+    },
+    {
+      "system": "onepa",
+      "venue": "Thomson CC",
+      "area": "Upper Thomson",
+      "mrt": "Thomson",
+      "date": "2026-12-20",
+      "start": "12:30",
+      "end": "21:30",
+      "courts": "Court 1",
+      "rate": "peak",
+      "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=ThomsonCC_badmintoncourts&date=20%2F12%2F2026&time=all"
     }
   ],
-  "onepa_note": "OnePA: no qualifying weekend blocks at the 25 central/west-central CCs as of Fri 11 Dec 10:05pm.",
+  "onepa_note": "OnePA: Thomson CC Court 1 is open 12:30–9:30pm peak on Sun 20 Dec. No other qualifying 2-hour afternoon block for Sat 19 or Sun 20 Dec at the 25 central/west-central CCs as of Sat 19 Dec 10:08pm.",
   "tennis": [
     {
       "system": "ActiveSG",
