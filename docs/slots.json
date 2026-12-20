@@ -1,36 +1,12 @@
 {
-  "checked_at": "2026-12-19T22:10:28+08:00",
+  "checked_at": "2026-12-20T12:24:15+08:00",
   "weekend": [
     "2026-12-19",
     "2026-12-20"
   ],
-  "source_note": "ActiveSG from the Tue 15 Dec 12:23pm SGT noon leftover scan; OnePA from the Fri 11 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
+  "source_note": "ActiveSG from the Sun 20 Dec 12:24pm SGT noon leftover scan; OnePA from the Fri 11 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
   "onepa_note": "OnePA: Thomson CC Court 1 is open 12:30–9:30pm peak on Sun 20 Dec. No other qualifying 2-hour afternoon block for Sat 19 or Sun 20 Dec at the 25 central/west-central CCs as of Sat 19 Dec 10:08pm.",
   "badminton": [
-    {
-      "system": "ActiveSG",
-      "venue": "MOE (Evans) Sport Hall",
-      "area": "Botanic Gardens / Stevens",
-      "mrt": "Stevens",
-      "date": "2026-12-20",
-      "start": "12:00",
-      "end": "14:00",
-      "courts": "1 court",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities"
-    },
-    {
-      "system": "ActiveSG",
-      "venue": "Swiss Cottage Secondary School Hall",
-      "area": "Bukit Batok",
-      "mrt": "Bukit Batok",
-      "date": "2026-12-20",
-      "start": "18:00",
-      "end": "20:00",
-      "courts": "2 courts",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities"
-    },
     {
       "system": "onepa",
       "venue": "Thomson CC",
@@ -47,49 +23,13 @@
   "tennis": [
     {
       "system": "ActiveSG",
-      "venue": "Jurong Town Tennis Courts",
-      "area": "Jurong East / Chinese Garden",
-      "mrt": "Chinese Garden",
-      "date": "2026-12-19",
+      "venue": "Kallang Tennis Centre",
+      "area": "Stadium",
+      "mrt": "Stadium",
+      "date": "2026-12-20",
       "start": "12:00",
       "end": "16:00",
-      "courts": "1 court until 1pm, 2 at 1–3pm, then 1",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
-    },
-    {
-      "system": "ActiveSG",
-      "venue": "Jurong West Tennis Centre",
-      "area": "Pioneer",
-      "mrt": "Pioneer",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "16:00",
-      "courts": "2 courts until 3pm, then 1",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
-    },
-    {
-      "system": "ActiveSG",
-      "venue": "Choa Chu Kang Tennis Centre",
-      "area": "Choa Chu Kang",
-      "mrt": "Choa Chu Kang",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "15:00",
-      "courts": "2 courts until 1pm, then 4",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
-    },
-    {
-      "system": "ActiveSG",
-      "venue": "Senja-Cashew Tennis Centre",
-      "area": "Cashew / Bukit Panjang",
-      "mrt": "Bukit Panjang",
-      "date": "2026-12-19",
-      "start": "12:00",
-      "end": "15:00",
-      "courts": "2 courts",
+      "courts": "9 courts until 1pm, 11 at 1–2pm, 10 at 2–3pm, then 9",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     },
@@ -100,20 +40,8 @@
       "mrt": "Choa Chu Kang",
       "date": "2026-12-20",
       "start": "12:00",
-      "end": "16:00",
-      "courts": "3 courts until 1pm, 4 at 1–3pm, then 3",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
-    },
-    {
-      "system": "ActiveSG",
-      "venue": "Jurong Town Tennis Courts",
-      "area": "Jurong East / Chinese Garden",
-      "mrt": "Chinese Garden",
-      "date": "2026-12-20",
-      "start": "12:00",
-      "end": "16:00",
-      "courts": "2 courts until 3pm, then 1",
+      "end": "15:00",
+      "courts": "2 courts until 1pm, 3 at 1–2pm, then 2",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     },
@@ -124,8 +52,8 @@
       "mrt": "Pioneer",
       "date": "2026-12-20",
       "start": "12:00",
-      "end": "16:00",
-      "courts": "2 courts until 3pm, then 1",
+      "end": "15:00",
+      "courts": "2 courts until 2pm, then 1",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     },
@@ -137,7 +65,7 @@
       "date": "2026-12-20",
       "start": "12:00",
       "end": "15:00",
-      "courts": "2 courts",
+      "courts": "2 courts until 1pm, then 1",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     }
