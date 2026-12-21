@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-20T12:24:15+08:00",
-  "source_note": "ActiveSG from the Sun 20 Dec 12:24pm SGT noon leftover scan; OnePA from the Fri 11 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
+  "checked_at": "2026-12-21T12:16:50+08:00",
+  "source_note": "ActiveSG from the Mon 21 Dec 12:16pm SGT noon leftover scan; OnePA from the Fri 11 Dec 10:05pm scan. Only 2-hour back-to-back blocks starting 12pm or later.",
   "weekend": [
-    "2026-12-19",
-    "2026-12-20"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "badminton": [
     {
@@ -23,25 +23,13 @@
   "tennis": [
     {
       "system": "ActiveSG",
-      "venue": "Kallang Tennis Centre",
-      "area": "Stadium",
-      "mrt": "Stadium",
-      "date": "2026-12-20",
-      "start": "12:00",
-      "end": "16:00",
-      "courts": "9 courts until 1pm, 11 at 1–2pm, 10 at 2–3pm, then 9",
-      "rate": "peak",
-      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
-    },
-    {
-      "system": "ActiveSG",
       "venue": "Choa Chu Kang Tennis Centre",
       "area": "Choa Chu Kang",
       "mrt": "Choa Chu Kang",
-      "date": "2026-12-20",
+      "date": "2026-12-26",
       "start": "12:00",
-      "end": "15:00",
-      "courts": "2 courts until 1pm, 3 at 1–2pm, then 2",
+      "end": "17:00",
+      "courts": "4 courts until 4pm, then 3",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     },
@@ -50,10 +38,34 @@
       "venue": "Jurong West Tennis Centre",
       "area": "Pioneer",
       "mrt": "Pioneer",
-      "date": "2026-12-20",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "17:00",
+      "courts": "2 courts until 4pm, then 1",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Jurong Town Tennis Courts",
+      "area": "Jurong East / Chinese Garden",
+      "mrt": "Chinese Garden",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "16:00",
+      "courts": "2 courts until 2pm, then 1",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Kallang Tennis Centre",
+      "area": "Stadium",
+      "mrt": "Stadium",
+      "date": "2026-12-26",
       "start": "12:00",
       "end": "15:00",
-      "courts": "2 courts until 2pm, then 1",
+      "courts": "10 courts until 1pm, 13 at 1–2pm, then 6",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     },
@@ -62,10 +74,82 @@
       "venue": "Senja-Cashew Tennis Centre",
       "area": "Cashew / Bukit Panjang",
       "mrt": "Bukit Panjang",
-      "date": "2026-12-20",
+      "date": "2026-12-26",
       "start": "12:00",
       "end": "15:00",
-      "courts": "2 courts until 1pm, then 1",
+      "courts": "2 courts",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Choa Chu Kang Tennis Centre",
+      "area": "Choa Chu Kang",
+      "mrt": "Choa Chu Kang",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "end": "18:00",
+      "courts": "4 courts until 1pm, 3 at 1–2pm, 2 at 2–3pm, 3 at 3–4pm, 4 at 4–5pm, then 3",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Jurong West Tennis Centre",
+      "area": "Pioneer",
+      "mrt": "Pioneer",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "end": "17:00",
+      "courts": "2 courts",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Jurong Town Tennis Courts",
+      "area": "Jurong East / Chinese Garden",
+      "mrt": "Chinese Garden",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "end": "16:00",
+      "courts": "2 courts",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Senja-Cashew Tennis Centre",
+      "area": "Cashew / Bukit Panjang",
+      "mrt": "Bukit Panjang",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "end": "16:00",
+      "courts": "2 courts until 2pm, then 1",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Kallang Tennis Centre",
+      "area": "Stadium",
+      "mrt": "Stadium",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "end": "15:00",
+      "courts": "7 courts until 1pm, 10 at 1–2pm, then 5",
+      "rate": "peak",
+      "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
+    },
+    {
+      "system": "ActiveSG",
+      "venue": "Burghley Tennis Centre",
+      "area": "Serangoon Gardens",
+      "mrt": "Serangoon",
+      "date": "2026-12-27",
+      "start": "12:00",
+      "end": "15:00",
+      "courts": "2 courts until 1pm, 3 at 1–2pm, then 1",
       "rate": "peak",
       "book_url": "https://activesg.gov.sg/facility-bookings/activities/B0KovYOcQun1mA4VowDq0/venues"
     }
