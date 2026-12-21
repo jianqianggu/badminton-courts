@@ -7,7 +7,7 @@ Do not put cookies, session tokens, login details, or account names in `data/`.
 ## Update the page
 
 1. Replace `data/latest.json`. It has `checked_at`, `weekend`, `badminton`, and `tennis`, plus optional `onepa_note` and `source_note`. Each slot has `system`, `venue`, `area`, `date`, `start`, `end`, `courts`, `rate`, and `book_url`. `mrt` is optional.
-2. Keep nearest stations in `data/venues.json` (`venue name` to station). The build fills `mrt` from that table when a slot omits it. A shorter name such as `Burghley` matches `Burghley Tennis Centre`.
+2. Keep nearest stations in `data/venues.json` (`venue name` to station). The build fills `mrt` from that table when a slot omits it. A shorter name such as `Burghley` matches `Burghley Tennis Centre`. Slots whose `date` is not in the `weekend` array are dropped, so a past date cannot stay on the page after the weekend rolls over.
 3. Before rebuilding, check whether availability changed. The check ignores `checked_at` and includes the resolved stations:
 
    ```bash

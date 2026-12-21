@@ -596,8 +596,13 @@ def public_document(data: dict, venues: dict[str, str]) -> dict:
         value = data.get(key)
         if isinstance(value, str) and value.strip():
             document[key] = value
-    document["badminton"] = [enrich_slot(slot, venues) for slot in data["badminton"]]
-    document["tennis"] = [enrich_slot(slot, venues) for slot in data["tennis"]]
+    weekend = set(data["weekend"])
+    document["badminton"] = [
+        enrich_slot(slot, venues) for slot in data["badminton"] if slot["date"] in weekend
+    ]
+    document["tennis"] = [
+        enrich_slot(slot, venues) for slot in data["tennis"] if slot["date"] in weekend
+    ]
     return document
 
 
@@ -626,10 +631,9 @@ def slot_sort_key(slot: dict) -> tuple:
 
 
 def days_for(weekend: list[str], slots: list[dict]) -> list[str]:
-    days = unique(weekend)
-    known = set(days)
-    extras = sorted({slot["date"] for slot in slots if slot["date"] not in known})
-    return days + extras
+    """Show only the weekend dates. Slots outside that list are not published."""
+    del slots
+    return unique(weekend)
 
 
 def rate_html(rate: str) -> str:
