@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T22:14:39+08:00",
-  "source_note": "ActiveSG from the Tue 22 Dec 12:22pm SGT noon leftover scan; OnePA from the Thu 24 Dec 10:14pm SGT scan. Only 2-hour back-to-back blocks starting 12pm or later.",
+  "checked_at": "2026-12-25T22:06:40+08:00",
+  "source_note": "ActiveSG from the Tue 22 Dec 12:22pm SGT noon leftover scan; OnePA from the Fri 25 Dec 10:05pm SGT scan. Only 2-hour back-to-back blocks starting 12pm or later.",
   "weekend": [
     "2026-12-26",
     "2026-12-27"
@@ -73,8 +73,20 @@
       "mrt": "Bugis",
       "date": "2026-12-26",
       "start": "12:30",
-      "end": "16:30",
-      "courts": "Court 3",
+      "end": "14:30",
+      "courts": "Court 3 then Court 1 (court switch)",
+      "rate": "peak",
+      "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=KampongGlamCC_badmintoncourts&date=26%2F12%2F2026&time=all"
+    },
+    {
+      "system": "onepa",
+      "venue": "Kampong Glam CC",
+      "area": "Bugis / Kampong Glam",
+      "mrt": "Bugis",
+      "date": "2026-12-26",
+      "start": "12:30",
+      "end": "14:30",
+      "courts": "Court 3 then Court 2 (court switch)",
       "rate": "peak",
       "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=KampongGlamCC_badmintoncourts&date=26%2F12%2F2026&time=all"
     },
@@ -104,23 +116,11 @@
     },
     {
       "system": "onepa",
-      "venue": "Kolam Ayer CC",
-      "area": "Bendemeer / Kallang",
-      "mrt": "Bendemeer",
-      "date": "2026-12-26",
-      "start": "14:30",
-      "end": "17:30",
-      "courts": "Court 2",
-      "rate": "peak",
-      "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=KolamAyerCC_badmintoncourts&date=26%2F12%2F2026&time=all"
-    },
-    {
-      "system": "onepa",
       "venue": "Telok Blangah CC",
       "area": "Telok Blangah",
       "mrt": "Telok Blangah",
       "date": "2026-12-26",
-      "start": "18:30",
+      "start": "19:30",
       "end": "21:30",
       "courts": "Court 1",
       "rate": "peak",
@@ -173,18 +173,6 @@
       "courts": "Court 1",
       "rate": "peak",
       "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=AyerRajahCC_badmintoncourts&date=27%2F12%2F2026&time=all"
-    },
-    {
-      "system": "onepa",
-      "venue": "Buona Vista CC",
-      "area": "Buona Vista",
-      "mrt": "Buona Vista",
-      "date": "2026-12-27",
-      "start": "19:30",
-      "end": "21:30",
-      "courts": "Court 1 then Court 3 (court switch)",
-      "rate": "peak",
-      "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=BuonaVistaCC_badmintoncourts&date=27%2F12%2F2026&time=all"
     },
     {
       "system": "onepa",
@@ -295,7 +283,7 @@
       "book_url": "https://www.onepa.gov.sg/facilities/availability?facilityId=WestCoastCC_badmintoncourts&date=27%2F12%2F2026&time=all"
     }
   ],
-  "onepa_note": "OnePA: 2-hour afternoon blocks on Sat 26 and Sun 27 Dec at Ayer Rajah CC, Kampong Glam CC, Kolam Ayer CC, Telok Blangah CC and West Coast CC, plus a Buona Vista CC court-switch block on Sun 27 Dec. Thomson CC has no open badminton those days (Sat 26 reserved for table tennis; Sun 27 booked). Checked Thu 24 Dec 10:14pm SGT.",
+  "onepa_note": "OnePA: 2-hour afternoon blocks on Sat 26 and Sun 27 Dec at Ayer Rajah CC, Kampong Glam CC, Telok Blangah CC, West Coast CC. Includes court-switch blocks at Kampong Glam CC on Sat 26 Dec and Telok Blangah CC on Sun 27 Dec. Thomson CC has no open badminton those days (Sat 26 reserved for table tennis; Sun 27 booked). Checked Fri 25 Dec 10:05pm SGT.",
   "tennis": [
     {
       "system": "ActiveSG",
